@@ -1,0 +1,6 @@
+{
+  "name": "HireMate AI",
+  "description": "AI-powered HR recruitment platform for automated PDF CV screening, candidate ranking, AI initial interviews, interview evaluation, and executive hiring reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
